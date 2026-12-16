@@ -1,0 +1,11 @@
+pair,detector,reference,tolerance_px,source_features,target_features,matches,correct_matches,precision
+0-1,harris,manual_H,3.0,398,390,71,19,0.2676056338028169
+1-2,harris,manual_H,3.0,390,555,52,39,0.75
+1_scale_1.5x,harris,known_scale,2.0,390,293,32,26,0.8125
+1_scale_2x,harris,known_scale,2.0,390,232,20,6,0.3
+1_scale_3x,harris,known_scale,2.0,390,137,13,1,0.07692307692307693
+0-1,dog,manual_H,3.0,829,1018,132,19,0.14393939393939395
+1-2,dog,manual_H,3.0,1018,1044,162,52,0.32098765432098764
+1_scale_1.5x,dog,known_scale,2.0,1018,608,149,51,0.3422818791946309
+1_scale_2x,dog,known_scale,2.0,1018,375,248,170,0.6854838709677419
+1_scale_3x,dog,known_scale,2.0,1018,201,114,13,0.11403508771929824

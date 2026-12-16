@@ -1,0 +1,2 @@
+reference_frame,status,stage,detail,canvas_width,canvas_height
+1,failed,canvas,The projection of frame 0 crosses infinity. A finite canvas cannot contain it.,,
